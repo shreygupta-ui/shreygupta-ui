@@ -69,9 +69,7 @@ A Machine Learning web application that predicts student academic performance ba
 
 **Built with:** Python, Scikit-learn, Pandas, Streamlit & Plotly.
 
-🌐 **[Live Demo](https://student-performance-shrey.streamlit.app)**
 
-💻 **[GitHub Repository](https://github.com/shreygupta-ui/student-performance-prediction-system)**
 
 ---
 
