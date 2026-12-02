@@ -59,7 +59,7 @@ I'm passionate about Artificial Intelligence, Machine Learning, and building rea
 
 ![Status](https://img.shields.io/badge/Status-Live-22C55E?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Domain-Machine%20Learning-8B5CF6?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+
 
 
 
